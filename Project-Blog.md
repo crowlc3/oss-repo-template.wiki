@@ -18,3 +18,8 @@ This week we made a lot of progress. I focused on the actual design of the front
 4/4/22
 
 This week I spent some time starting the Code of Conduct page. I based a lot of it off of the RCOS Telescope repository. After discussing with my teammates anything else we want to include, that will be done. I also need to discuss some ideas of how we should make our contribution guidelines.
+
+
+4/27/22
+
+In the past few weeks we were able to finish up our Chrome extension. I spent time trying to get the slider bar to actually interact with the backend. This was successful after a while of tinkering. I also changed some of the front end to look nicer. The setup for future development was also laid out for the front end. Finally, I was able to get the icons working properly on all of the different Chrome Extension pages for our project.
